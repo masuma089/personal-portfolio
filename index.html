@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuma Shikder | Portfolio</title>
+
+    <!-- google font -->
+    <link href="fonts/fonts.css" rel="stylesheet">
+    <!-- font awesome icons -->
+    <link rel="stylesheet" href="lib/fontawesome/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== navbar start ========== -->
+    <div class="navbar">
+    <div class="container">
+        <a href="#home" class="logo">Masuma<span>.</span></a>
+
+        <ul class="menu" id="menu">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#education" onclick="closeMenu()">Education</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+
+        <!-- mobile menu button -->
+        <div class="menu-btn" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+    </div>
+    <!-- ========== navbar end ========== -->
+
+
+    <!-- ========== home / profile section ========== -->
+    <div class="home" id="home">
+    <div class="container">
+        <div class="home-text">
+            <p class="small-text">Hello, I am</p>
+            <h1>Masuma Shikder</h1>
+            <h2>I am a <span id="typing" class="color"></span><span class="cursor">|</span></h2>
+            <p>I craft digital experiences that blend form and function. I design websites and mobile apps that are simple, beautiful and easy to use.</p>
+
+            <div class="home-btns">
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#projects" class="btn btn-border">My Work</a>
+            </div>
+
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/masuma-shikder/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- three.js 3d canvas -->
+        <div class="home-3d" id="box3d">
+            <p class="hint">Move mouse or click here</p>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== about section ========== -->
+    <div class="section" id="about">
+    <div class="container">
+        <h2 class="title">About Me</h2>
+
+        <div class="about">
+            <div class="about-img">
+                <!-- ekhane nijer chobi dite hobe -->
+                <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=600" alt="my workspace">
+            </div>
+
+            <div class="about-text">
+                <h3>UI/UX Designer | UX Researcher | Product Designer</h3>
+                <p>Hello, I'm Masuma Shikder, a UI/UX Designer who loves to turn ideas into beautiful and useful interfaces. I work on Web Design and Mobile App Design. I like to talk with users, understand their problems and make designs that really help them.</p>
+                <p>Now I am working as a User Interface Designer at Pivew and also studying Multimedia and Creative Technology at Daffodil International University.</p>
+
+                <div class="info">
+                    <p><b>Name:</b> Masuma Shikder</p>
+                    <p><b>Email:</b> masumashikder03@gmail.com</p>
+                    <p><b>From:</b> Dhaka, Bangladesh</p>
+                    <p><b>Study:</b> BSc in MCT, DIU</p>
+                    <p><b>Job:</b> UI Designer at Pivew</p>
+                    <p><b>Experience:</b> 3+ Years</p>
+                </div>
+
+                <a href="#" class="btn">Download CV <i class="fa-solid fa-download"></i></a>
+            </div>
+        </div>
+
+        <!-- counter boxes -->
+        <div class="counters">
+            <div class="counter-box">
+                <h2 class="count" data-number="3">0</h2>
+                <p>Years Experience</p>
+            </div>
+            <div class="counter-box">
+                <h2 class="count" data-number="15">0</h2>
+                <p>Projects Done</p>
+            </div>
+            <div class="counter-box">
+                <h2 class="count" data-number="10">0</h2>
+                <p>Happy Clients</p>
+            </div>
+            <div class="counter-box">
+                <h2 class="count" data-number="1">0</h2>
+                <p>Certification</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== skills section ========== -->
+    <div class="section gray" id="skills">
+    <div class="container">
+        <h2 class="title">My Skills</h2>
+
+        <div class="skills">
+            <div class="skill-box">
+                <div class="skill-name"><span>UI Design</span><span>90%</span></div>
+                <div class="bar"><div class="fill" data-width="90%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name"><span>Qualitative Research</span><span>85%</span></div>
+                <div class="bar"><div class="fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name"><span>User Interviews</span><span>85%</span></div>
+                <div class="bar"><div class="fill" data-width="85%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name"><span>Wireframe & Prototype</span><span>80%</span></div>
+                <div class="bar"><div class="fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name"><span>Mobile App Design</span><span>80%</span></div>
+                <div class="bar"><div class="fill" data-width="80%"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-name"><span>HTML & CSS</span><span>70%</span></div>
+                <div class="bar"><div class="fill" data-width="70%"></div></div>
+            </div>
+        </div>
+
+        <!-- tools -->
+        <h3 class="sub-title">Tools I Use</h3>
+        <div class="tools">
+            <div class="tool"><i class="fa-brands fa-figma"></i><p>Figma</p></div>
+            <div class="tool"><i class="fa-solid fa-pen-ruler"></i><p>Adobe XD</p></div>
+            <div class="tool"><i class="fa-solid fa-image"></i><p>Photoshop</p></div>
+            <div class="tool"><i class="fa-brands fa-wordpress"></i><p>WordPress</p></div>
+            <div class="tool"><i class="fa-brands fa-html5"></i><p>HTML5</p></div>
+            <div class="tool"><i class="fa-brands fa-css3-alt"></i><p>CSS3</p></div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== services section ========== -->
+    <div class="section" id="services">
+    <div class="container">
+        <h2 class="title">My Services</h2>
+
+        <div class="services">
+            <div class="service-box">
+                <i class="fa-solid fa-pen-nib"></i>
+                <h3>UI Design</h3>
+                <p>Clean and modern interface design that looks good and is easy to use.</p>
+            </div>
+            <div class="service-box">
+                <i class="fa-solid fa-users"></i>
+                <h3>UX Research</h3>
+                <p>User interviews and qualitative research to understand real user needs.</p>
+            </div>
+            <div class="service-box">
+                <i class="fa-solid fa-desktop"></i>
+                <h3>Web Design</h3>
+                <p>Website design for business, portfolio and WordPress based sites.</p>
+            </div>
+            <div class="service-box">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <h3>Mobile App Design</h3>
+                <p>Simple and user friendly app screens for Android and iOS.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== projects section ========== -->
+    <div class="section gray" id="projects">
+    <div class="container">
+        <h2 class="title">My Projects</h2>
+
+        <!-- filter buttons -->
+        <div class="filter">
+            <button class="filter-btn active" onclick="filterProject('all', this)">All</button>
+            <button class="filter-btn" onclick="filterProject('web', this)">Website</button>
+            <button class="filter-btn" onclick="filterProject('wordpress', this)">WordPress</button>
+            <button class="filter-btn" onclick="filterProject('game', this)">Game</button>
+        </div>
+
+        <div class="projects">
+            <div class="card web">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=800&fit=crop" alt="portfolio">
+                </div>
+                <div class="card-text">
+                    <h3>Personal Portfolio</h3>
+                    <p>My portfolio website with Three.js 3D object.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card wordpress">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&h=800&fit=crop" alt="food website">
+                </div>
+                <div class="card-text">
+                    <h3>Food Website</h3>
+                    <p>A restaurant website with food menu and gallery.</p>
+                    <div class="tags"><span>WordPress</span><span>Plugin</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card wordpress">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&h=800&fit=crop" alt="travel website">
+                </div>
+                <div class="card-text">
+                    <h3>Travel Website</h3>
+                    <p>A travel website with places, tour plan and booking.</p>
+                    <div class="tags"><span>WordPress</span><span>Theme</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card game">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&h=800&fit=crop" alt="game">
+                </div>
+                <div class="card-text">
+                    <h3>AI Tic Tac Toe</h3>
+                    <p>A game where you play against the computer.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card web">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200&h=800&fit=crop" alt="mct website">
+                </div>
+                <div class="card-text">
+                    <h3>MCT Department Website</h3>
+                    <p>Department website with dark mode and Bangla language.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="card wordpress">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop" alt="landing page">
+                </div>
+                <div class="card-text">
+                    <h3>Landing Page</h3>
+                    <p>A single page website with AI chatbot.</p>
+                    <div class="tags"><span>WordPress</span><span>Elementor</span></div>
+                    <a href="#" class="link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== education & experience section ========== -->
+    <div class="section" id="education">
+    <div class="container">
+        <h2 class="title">Education & Experience</h2>
+
+        <div class="timeline-wrap">
+            <!-- education -->
+            <div class="timeline">
+                <h3 class="sub-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+
+                <div class="time-box">
+                    <span class="year">Jan 2025 - Dec 2028</span>
+                    <h4>BSc in Multimedia & Creative Technology (MCT)</h4>
+                    <p>Daffodil International University (DIU)</p>
+                </div>
+                <div class="time-box">
+                    <span class="year">Nov 2022 - Feb 2025</span>
+                    <h4>Bachelor of Business Studies (BBS)</h4>
+                    <p>Narayanganj Government Mohila College</p>
+                </div>
+            </div>
+
+            <!-- experience -->
+            <div class="timeline">
+                <h3 class="sub-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+
+                <div class="time-box">
+                    <span class="year">Jan 2023 - Present</span>
+                    <h4>User Interface Designer</h4>
+                    <p>Pivew - WordPress Driven Solutions, Dhaka</p>
+                </div>
+                <div class="time-box">
+                    <span class="year">Certification</span>
+                    <h4>UI UX Design | Grid System</h4>
+                    <p>Learned grid system and layout for UI/UX design.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== design process section ========== -->
+    <div class="section gray" id="process">
+    <div class="container">
+        <h2 class="title">My Design Process</h2>
+
+        <div class="process">
+            <div class="step">
+                <span class="step-no">01</span>
+                <h4>Research</h4>
+                <p>Talk with users and do qualitative research to find the real problem.</p>
+            </div>
+            <div class="step">
+                <span class="step-no">02</span>
+                <h4>Wireframe</h4>
+                <p>Make simple sketches and wireframes to plan the layout.</p>
+            </div>
+            <div class="step">
+                <span class="step-no">03</span>
+                <h4>Design</h4>
+                <p>Create the final UI with color, typography and grid system.</p>
+            </div>
+            <div class="step">
+                <span class="step-no">04</span>
+                <h4>Test</h4>
+                <p>Test the design with users, challenge assumptions and improve it.</p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== contact section ========== -->
+    <div class="section" id="contact">
+    <div class="container">
+        <h2 class="title">Contact Me</h2>
+
+        <div class="contact">
+            <div class="contact-info">
+                <h3>Let's work together!</h3>
+                <p>If you have any project or question, feel free to message me.</p>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>masumashikder03@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <p><a href="https://www.linkedin.com/in/masuma-shikder/" target="_blank" class="link">linkedin.com/in/masuma-shikder</a></p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="sendMessage(); return false;">
+                <div class="row">
+                    <input type="text" id="name" placeholder="Your Name">
+                    <input type="email" id="email" placeholder="Your Email">
+                </div>
+                <input type="text" id="subject" placeholder="Subject">
+                <textarea id="message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+    </div>
+
+
+    <!-- ========== footer ========== -->
+    <div class="footer">
+    <div class="container">
+        <a href="#home" class="logo">Masuma<span>.</span></a>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/masuma-shikder/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p>Copyright &copy; 2026 Masuma Shikder. All rights reserved.</p>
+    </div>
+    </div>
+
+    <!-- back to top button -->
+    <a href="#home" class="top-btn" id="topBtn"><i class="fa-solid fa-arrow-up"></i></a>
+
+
+    <!-- three.js link -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
